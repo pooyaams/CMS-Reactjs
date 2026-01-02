@@ -1,0 +1,473 @@
+{
+  "users": [
+    {
+      "id": "6",
+      "name": "سعید جعفری",
+      "username": "saeed.jafari",
+      "email": "saeed.jafari@gmail.com",
+      "city": "قم",
+      "createdAt": "2024-02-22"
+    },
+    {
+      "id": "7",
+      "name": "مهدی قاسمی",
+      "username": "mehdi.ghasemi",
+      "email": "mehdi.ghasemi@gmail.com",
+      "city": "کرج",
+      "createdAt": "2024-03-01"
+    },
+    {
+      "id": "8",
+      "name": "پیمان نادری",
+      "username": "peyman.naderi",
+      "email": "naderi.peyman@gmail.com",
+      "city": "ارومیه",
+      "createdAt": "2024-03-06"
+    },
+    {
+      "id": "9",
+      "name": "فرزاد کاظمی",
+      "username": "farzad.kazemi",
+      "email": "kazemi.f@gmail.com",
+      "city": "رشت",
+      "createdAt": "2024-03-12"
+    },
+    {
+      "id": "10",
+      "name": "وحید سلیمانی",
+      "username": "vahid.soleimani",
+      "email": "soleimani.v@gmail.com",
+      "city": "ساری",
+      "createdAt": "2024-03-18"
+    },
+    {
+      "id": "11",
+      "name": "مسعود حیدری",
+      "username": "masoud.heydari",
+      "email": "heydari.m@gmail.com",
+      "city": "اهواز",
+      "createdAt": "2024-03-25"
+    },
+    {
+      "id": "12",
+      "name": "حمید قربانی",
+      "username": "hamid.ghorbani",
+      "email": "ghorbani.h@gmail.com",
+      "city": "بندرعباس",
+      "createdAt": "2024-04-01"
+    },
+    {
+      "id": "13",
+      "name": "بهنام فراهانی",
+      "username": "behnam.farahani",
+      "email": "farahani.b@gmail.com",
+      "city": "اراک",
+      "createdAt": "2024-04-05"
+    },
+    {
+      "id": "14",
+      "name": "یاسر عباسی",
+      "username": "yaser.abbasi",
+      "email": "abbasi.y@gmail.com",
+      "city": "زنجان",
+      "createdAt": "2024-04-11"
+    },
+    {
+      "id": "15",
+      "name": "میلاد اکبری",
+      "username": "milad.akbari",
+      "email": "akbari.m@gmail.com",
+      "city": "قزوین",
+      "createdAt": "2024-04-18"
+    },
+    {
+      "id": "16",
+      "name": "مجتبی رفیعی",
+      "username": "mojtaba.rafiei",
+      "email": "rafiei.m@gmail.com",
+      "city": "همدان",
+      "createdAt": "2024-04-22"
+    },
+    {
+      "id": "17",
+      "name": "آرش زمانی",
+      "username": "arash.zamani",
+      "email": "zamani.a@gmail.com",
+      "city": "سنندج",
+      "createdAt": "2024-05-01"
+    },
+    {
+      "id": "18",
+      "name": "نوید کریمی",
+      "username": "navid.karimi",
+      "email": "karimi.n@gmail.com",
+      "city": "یاسوج",
+      "createdAt": "2024-05-06"
+    },
+    {
+      "id": "19",
+      "name": "حمزه مرادی",
+      "username": "hamzeh.moradi",
+      "email": "moradi.h@gmail.com",
+      "city": "خرم‌آباد",
+      "createdAt": "2024-05-12"
+    },
+    {
+      "id": "20",
+      "name": "احسان محمودی",
+      "username": "ehsan.mahmoudi",
+      "email": "mahmoudi.e@gmail.com",
+      "city": "گرگان",
+      "createdAt": "2024-05-18"
+    },
+    {
+      "id": "21",
+      "name": "شهاب نعمتی",
+      "username": "shahab.nemati",
+      "email": "nemati.s@gmail.com",
+      "city": "بوشهر",
+      "createdAt": "2024-05-25"
+    },
+    {
+      "id": "22",
+      "name": "فرهاد شریفی",
+      "username": "farhad.sharifi",
+      "email": "sharifi.f@gmail.com",
+      "city": "کرمان",
+      "createdAt": "2024-06-01"
+    },
+    {
+      "id": "23",
+      "name": "حبیب صادقی",
+      "username": "habib.sadeghi",
+      "email": "sadeghi.h@gmail.com",
+      "city": "یزد",
+      "createdAt": "2024-06-06"
+    },
+    {
+      "id": "24",
+      "name": "احمد زمانی",
+      "username": "ahmad.zamani",
+      "email": "zamani.ah@gmail.com",
+      "city": "کاشان",
+      "createdAt": "2024-06-12"
+    },
+    {
+      "id": "25",
+      "name": "رامین دهقانی",
+      "username": "ramin.dehghani",
+      "email": "dehghani.r@gmail.com",
+      "city": "رفسنجان",
+      "createdAt": "2024-06-18"
+    },
+    {
+      "id": "26",
+      "name": "کیوان صادقی",
+      "username": "keyvan.sadeghi",
+      "email": "keyvan.s@gmail.com",
+      "city": "لاهیجان",
+      "createdAt": "2024-06-22"
+    },
+    {
+      "id": "27",
+      "name": "سروش احمدپور",
+      "username": "soroush.ahmadpour",
+      "email": "ahmadpour.s@gmail.com",
+      "city": "آمل",
+      "createdAt": "2024-07-01"
+    },
+    {
+      "id": "28",
+      "name": "نیما شاکری",
+      "username": "nima.shakeri",
+      "email": "shakeri.n@gmail.com",
+      "city": "مراغه",
+      "createdAt": "2024-07-05"
+    },
+    {
+      "id": "29",
+      "name": "پویا رستمی",
+      "username": "pooya.rostami",
+      "email": "rostami.p@gmail.com",
+      "city": "ملایر",
+      "createdAt": "2024-07-10"
+    },
+    {
+      "id": "30",
+      "name": "مبین لطیفی",
+      "username": "mobin.latifi",
+      "email": "latifi.m@gmail.com",
+      "city": "بجنورد",
+      "createdAt": "2024-07-15"
+    },
+    {
+      "id": "31",
+      "name": "امید خالقی",
+      "username": "omid.khaleghi",
+      "email": "khaleghi.o@gmail.com",
+      "city": "ایلام",
+      "createdAt": "2024-07-20"
+    },
+    {
+      "id": "32",
+      "name": "بهرام نظری",
+      "username": "bahram.nazari",
+      "email": "nazari.b@gmail.com",
+      "city": "سنندج",
+      "createdAt": "2024-07-25"
+    },
+    {
+      "id": "33",
+      "name": "علیرضا فاطمی",
+      "username": "alireza.fatemi",
+      "email": "fatemi.a@gmail.com",
+      "city": "نیشابور",
+      "createdAt": "2024-08-01"
+    },
+    {
+      "id": "34",
+      "name": "پارسا رحمانی",
+      "username": "parsa.rahmani",
+      "email": "rahmani.p@gmail.com",
+      "city": "پاکدشت",
+      "createdAt": "2024-08-06"
+    },
+    {
+      "id": "35",
+      "name": "سامان توکلی",
+      "username": "saman.tavakoli",
+      "email": "tavakoli.s@gmail.com",
+      "city": "دزفول",
+      "createdAt": "2024-08-10"
+    },
+    {
+      "id": "2984",
+      "name": "پویا امیرصادقی",
+      "username": "pooyams",
+      "email": "pooya@gmail.com",
+      "city": "ساری",
+      "createdAt": "2026-01-02T08:38:30.057Z"
+    },
+    {
+      "id": "a19b",
+      "name": "سما معنوی",
+      "username": "sama.mnv",
+      "email": "sama@gmail.com",
+      "city": "ساری",
+      "createdAt": "2026-01-02T08:38:30.057Z"
+    },
+    {
+      "id": "6599",
+      "name": "سارا خوشابی",
+      "username": "sara.kbi",
+      "email": "sara@gmail.com",
+      "city": "تهران",
+      "createdAt": "2026-01-02T08:38:30.057Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "name": "لپ‌تاپ لنوو IdeaPad 3",
+      "slug": "lenovo-ideapad-3",
+      "stock": 5,
+      "price": 32500000
+    },
+    {
+      "id": "3",
+      "name": "هدفون بی‌سیم شیائومی Redmi Buds 4",
+      "slug": "xiaomi-redmi-buds-4",
+      "stock": 20,
+      "price": 2150000
+    },
+    {
+      "id": "4",
+      "name": "ماوس بی‌سیم لاجیتک M185",
+      "slug": "logitech-m185",
+      "stock": 30,
+      "price": 780000
+    },
+    {
+      "id": "5",
+      "name": "کیبورد مکانیکی ردراگون K552",
+      "slug": "redragon-k552",
+      "stock": 8,
+      "price": 2650000
+    },
+    {
+      "id": "6",
+      "name": "مانیتور 24 اینچ ایسوس VA24E",
+      "slug": "asus-va24e",
+      "stock": 6,
+      "price": 9200000
+    },
+    {
+      "id": "7",
+      "name": "هارد اکسترنال وسترن دیجیتال 1 ترابایت",
+      "slug": "wd-external-1tb",
+      "stock": 15,
+      "price": 3450000
+    },
+    {
+      "id": "8",
+      "name": "فلش مموری سن‌دیسک 64 گیگابایت",
+      "slug": "sandisk-64gb-usb",
+      "stock": 40,
+      "price": 520000
+    },
+    {
+      "id": "9",
+      "name": "اسپیکر بلوتوثی جی‌بی‌ال Flip 6",
+      "slug": "jbl-flip-6",
+      "stock": 10,
+      "price": 6800000
+    },
+    {
+      "id": "10",
+      "name": "تبلت سامسونگ Galaxy Tab A8",
+      "slug": "samsung-tab-a8",
+      "stock": 7,
+      "price": 14500000
+    },
+    {
+      "id": "11",
+      "name": "شارژر دیواری اپل 20 وات",
+      "slug": "apple-20w-charger",
+      "stock": 25,
+      "price": 1250000
+    },
+    {
+      "id": "12",
+      "name": "پاوربانک انکر 20000 میلی‌آمپر",
+      "slug": "anker-powerbank-20000",
+      "stock": 14,
+      "price": 3950000
+    },
+    {
+      "id": "13",
+      "name": "کابل شارژ تایپ C سامسونگ",
+      "slug": "samsung-type-c-cable",
+      "stock": 50,
+      "price": 280000
+    },
+    {
+      "id": "14",
+      "name": "ساعت هوشمند شیائومی Mi Band 8",
+      "slug": "xiaomi-mi-band-8",
+      "stock": 18,
+      "price": 2100000
+    },
+    {
+      "id": "15",
+      "name": "دوربین تحت شبکه شیائومی",
+      "slug": "xiaomi-ip-camera",
+      "stock": 9,
+      "price": 1750000
+    },
+    {
+      "id": "16",
+      "name": "مودم TD-LTE ایرانسل",
+      "slug": "irancell-tdlte-modem",
+      "stock": 11,
+      "price": 3200000
+    },
+    {
+      "id": "17",
+      "name": "روتر بی‌سیم تی‌پی‌لینک Archer C6",
+      "slug": "tplink-archer-c6",
+      "stock": 13,
+      "price": 2950000
+    },
+    {
+      "id": "18",
+      "name": "پرینتر لیزری اچ‌پی 107a",
+      "slug": "hp-107a-printer",
+      "stock": 4,
+      "price": 8650000
+    },
+    {
+      "id": "19",
+      "name": "اسکنر کانن LiDE 300",
+      "slug": "canon-lide-300",
+      "stock": 3,
+      "price": 7200000
+    },
+    {
+      "id": "20",
+      "name": "وب‌کم لاجیتک C270",
+      "slug": "logitech-c270",
+      "stock": 16,
+      "price": 1950000
+    },
+    {
+      "id": "21",
+      "name": "میکروفون USB بویا M1",
+      "slug": "boya-m1-usb",
+      "stock": 22,
+      "price": 1450000
+    },
+    {
+      "id": "22",
+      "name": "پایه نگهدارنده موبایل رومیزی",
+      "slug": "desktop-phone-holder",
+      "stock": 35,
+      "price": 350000
+    },
+    {
+      "id": "23",
+      "name": "کارت حافظه سن‌دیسک 128 گیگابایت",
+      "slug": "sandisk-128gb-sd",
+      "stock": 28,
+      "price": 980000
+    },
+    {
+      "id": "24",
+      "name": "کیس کامپیوتر گرین Z5",
+      "slug": "green-z5-case",
+      "stock": 6,
+      "price": 4100000
+    },
+    {
+      "id": "25",
+      "name": "پاور کامپیوتر کولر مستر 650 وات",
+      "slug": "coolermaster-650w-psu",
+      "stock": 5,
+      "price": 5350000
+    },
+    {
+      "id": "27",
+      "name": "پردازنده اینتل Core i5 نسل 12",
+      "slug": "intel-core-i5-12th",
+      "stock": 4,
+      "price": 11500000
+    },
+    {
+      "id": "28",
+      "name": "کارت گرافیک RTX 3060 ایسوس",
+      "slug": "asus-rtx-3060",
+      "stock": 2,
+      "price": 28500000
+    },
+    {
+      "id": "29",
+      "name": "خنک‌کننده پردازنده دیپ کول",
+      "slug": "deepcool-cpu-cooler",
+      "stock": 9,
+      "price": 1650000
+    },
+    {
+      "id": "30",
+      "name": "کیف لپ‌تاپ 15.6 اینچ",
+      "slug": "laptop-bag-15-6",
+      "stock": 19,
+      "price": 890000
+    },
+    {
+      "id": "2f67",
+      "name": "سامسونگ گلکسی S25Fe",
+      "price": 75000000,
+      "stock": 23,
+      "slug": "samsung-S25Fe"
+    }
+  ]
+}
